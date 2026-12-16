@@ -23,3 +23,9 @@ Blockscout provides tools to help you debug smart contracts and transactions:
 
 Mainnet explorer: [Mainnet Blockscout](https://explorer.mode.network/)\
 Testnet explorer:  [Sepolia Blockscout](https://sepolia.explorer.mode.network)
+
+***
+
+### Codex Scan
+
+Use [Codex Scan](https://scan.codex.io/mode) to look up a Mode mainnet transaction by hash and see which tokens changed hands.
